@@ -9,7 +9,6 @@ thumbnail_alt: Diagram of perceived bird detections during a 10-minute, 100-metr
 tags:
 - Data science
 - Ecology
-- Bird monitoring
 ---
 
 Bird point counts are a practical way to monitor bird populations, but the number of birds observed is usually lower than the number that were present. Correcting for birds that go undetected can require detailed distance estimates, tracking individual birds, or returning to the same locations for multiple surveys. Collecting that information is difficult in the field, and errors can bias estimates of population density.
