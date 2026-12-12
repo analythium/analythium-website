@@ -86,6 +86,14 @@
   services: ["engineering", "training"]
   sector: Provincial government
 
+- name: Transportation and Infrastructure, Manitoba Government
+  data: mti
+  logo_path: /assets/images/clients/mti.png
+  url: https://www.gov.mb.ca/mti/index.html
+  featured: yes
+  services: ["data-science", "engineering"]
+  sector: Provincial government
+
 - name: FastR&D LLC
   data: fastrnd
   logo_path: /assets/images/clients/fastrnd.png
