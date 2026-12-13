@@ -9,6 +9,7 @@
     </button>
     <div class="collapse navbar-collapse" id="site-nav">
       <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+        <li class="nav-item"><a class="nav-link{% if page.url contains '/products/' %} active{% endif %}" href="{{ '/products/' | relative_url }}"{% if page.url contains '/products/' %} aria-current="{% if page.url == '/products/' %}page{% else %}location{% endif %}"{% endif %}>Products</a></li>
         <li class="nav-item dropdown">
           <button class="nav-link dropdown-toggle{% if page.url contains '/services/' %} active{% endif %}" type="button" data-bs-toggle="dropdown" aria-expanded="false">Services</button>
           <ul class="dropdown-menu">
